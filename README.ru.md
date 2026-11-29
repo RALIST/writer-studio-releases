@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://authr.app/og/appicon.png" width="128" alt="Логотип Writer Studio">
+  <img src="assets/appicon-128.png" width="128" alt="Логотип Writer Studio">
 </p>
 
 # Writer Studio
@@ -7,6 +7,8 @@
 Writer Studio — бесплатная программа для работы над романами и другой длинной прозой. Пиши по сценам, веди вики книги с персонажами и сюжетными линиями, выгружай готовую рукопись. Проекты хранятся в папках на твоём компьютере. Для письма, корректуры и экспорта не нужны интернет, учётная запись, подписка или ИИ.
 
 [Скачать](https://authr.app/ru/download/) · [Быстрый старт](https://authr.app/ru/docs/quickstart/) · [Документация](https://authr.app/ru/docs/) · [Что нового](https://authr.app/ru/updates/) · [English](README.md) · [Español](README.es.md) · [Português (Brasil)](README.pt.md)
+
+**Иконка Writer Studio (PNG):** [64×64](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-64.png) · [128×128](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-128.png) · [256×256](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-256.png) · [512×512](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-512.png) · [1024×1024](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon.png)
 
 ## Загрузка и установка
 

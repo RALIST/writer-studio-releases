@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://authr.app/og/appicon.png" width="128" alt="Logotipo do Writer Studio">
+  <img src="assets/appicon-128.png" width="128" alt="Logotipo do Writer Studio">
 </p>
 
 # Writer Studio
@@ -7,6 +7,8 @@
 O Writer Studio é um aplicativo gratuito que funciona offline, feito para escrever romances e outras obras longas de ficção. Escreva cena por cena, organize personagens e tramas na Wiki do livro e exporte o manuscrito final. Os projetos ficam em pastas no seu computador. Você não precisa de conta, assinatura nem IA para escrever, revisar ou exportar.
 
 [Baixar](https://authr.app/pt/download/) · [Guia de início rápido](https://authr.app/pt/docs/quickstart/) · [Documentação](https://authr.app/pt/docs/) · [Novidades](https://authr.app/pt/updates/) · [English](README.md) · [Русский](README.ru.md) · [Español](README.es.md)
+
+**Ícone do Writer Studio (PNG):** [64×64](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-64.png) · [128×128](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-128.png) · [256×256](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-256.png) · [512×512](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon-512.png) · [1024×1024](https://raw.githubusercontent.com/RALIST/writer-studio-releases/main/assets/appicon.png)
 
 ## Download e instalação
 
