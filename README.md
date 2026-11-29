@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RALIST/writer-studio-releases/master/assets/appicon.png" width="128" alt="Writer Studio">
+  <img src="https://authr.app/og/appicon.png" width="128" alt="Writer Studio">
 </p>
 
 <h1 align="center">Writer Studio</h1>
@@ -28,7 +28,7 @@
 
 | Platform | Download | Notes |
 |----------|----------|-------|
-| **macOS** | [Universal (.tar.gz)](https://github.com/RALIST/writer-studio-releases/releases/latest) | Apple Silicon & Intel, macOS 11+ |
+| **macOS** | [Universal (.tar.gz)](https://github.com/RALIST/writer-studio-releases/releases/latest) | Apple Silicon & Intel, macOS 13+ |
 | **Windows** | [Installer (.exe)](https://github.com/RALIST/writer-studio-releases/releases/latest) | 64-bit, Windows 10+ |
 | **Linux** | [AppImage](https://github.com/RALIST/writer-studio-releases/releases/latest) · [.deb](https://github.com/RALIST/writer-studio-releases/releases/latest) | 64-bit, Ubuntu 20.04+ |
 
