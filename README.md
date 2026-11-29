@@ -6,7 +6,7 @@
 
 Writer Studio is a free, offline writing app for novels and other long-form fiction. Write scene by scene, keep characters and plotlines in a Book Wiki, and export the finished manuscript. Projects live in folders on your computer. You don't need an account, a subscription, or AI to write, proofread, or export.
 
-[Download](https://authr.app/en/download/) · [Quick Start](https://authr.app/en/docs/quickstart/) · [Documentation](https://authr.app/en/docs/) · [What's new](https://authr.app/en/updates/) · [Русский](README.ru.md)
+[Download](https://authr.app/en/download/) · [Quick Start](https://authr.app/en/docs/quickstart/) · [Documentation](https://authr.app/en/docs/) · [What's new](https://authr.app/en/updates/) · [Русский](README.ru.md) · [Español](README.es.md) · [Português (Brasil)](README.pt.md)
 
 ## Download and install
 

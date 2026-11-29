@@ -6,7 +6,7 @@
 
 Writer Studio — бесплатная программа для работы над романами и другой длинной прозой. Пиши по сценам, веди вики книги с персонажами и сюжетными линиями, выгружай готовую рукопись. Проекты хранятся в папках на твоём компьютере. Для письма, корректуры и экспорта не нужны интернет, учётная запись, подписка или ИИ.
 
-[Скачать](https://authr.app/ru/download/) · [Быстрый старт](https://authr.app/ru/docs/quickstart/) · [Документация](https://authr.app/ru/docs/) · [Что нового](https://authr.app/ru/updates/) · [English](README.md)
+[Скачать](https://authr.app/ru/download/) · [Быстрый старт](https://authr.app/ru/docs/quickstart/) · [Документация](https://authr.app/ru/docs/) · [Что нового](https://authr.app/ru/updates/) · [English](README.md) · [Español](README.es.md) · [Português (Brasil)](README.pt.md)
 
 ## Загрузка и установка
 
