@@ -12,7 +12,7 @@ Writer Studio es una aplicación gratuita que funciona sin conexión, pensada pa
 
 ## Descarga e instalación
 
-Writer Studio está en **alfa pública**. Conserva una copia de seguridad aparte de tus proyectos importantes.
+Writer Studio está en **beta pública**. Conserva una copia de seguridad aparte de tus proyectos importantes.
 
 | Plataforma | Paquetes | Requisitos |
 | --- | --- | --- |

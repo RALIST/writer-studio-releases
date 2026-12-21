@@ -12,7 +12,7 @@ O Writer Studio é um aplicativo gratuito que funciona offline, feito para escre
 
 ## Download e instalação
 
-O Writer Studio está em **alfa pública**. Mantenha uma cópia de segurança separada dos projetos importantes.
+O Writer Studio está em **beta pública**. Mantenha uma cópia de segurança separada dos projetos importantes.
 
 | Plataforma | Pacotes | Requisitos |
 | --- | --- | --- |

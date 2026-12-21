@@ -12,7 +12,7 @@ Writer Studio is a free, offline writing app for novels and other long-form fict
 
 ## Download and install
 
-Writer Studio is in **public alpha**. Keep a separate backup of important projects.
+Writer Studio is in **public beta**. Keep a separate backup of important projects.
 
 | Platform | Builds | Requirements |
 | --- | --- | --- |
